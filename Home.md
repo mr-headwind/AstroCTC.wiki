@@ -14,6 +14,10 @@ While AstroCTC is primarily designed for astronomical use, it can also serve as 
 
 AstroCTC has a number features for easy capture. You can save and maintain preset profiles for different cameras, objects and conditions. All controls and settings available for the camera are shown and night vision is also an option. Video capture can limited by time, number of frames or unlimited. Snapshots can be in multiples and there is also a block delay option for time-lapse.
 
+### **Screenshots**
+
+
+
 ### **Samples**
 
 
