@@ -1,0 +1,15 @@
+Welcome to the AstroCTC wiki!
+
+# **DESCRIPTION**
+
+AstroCTC (Astronomical CCD in Telescope Capture) is primarily designed to view and capture video and images of the Planets and the Moon using a camera and a telescope. A suitable astronomical CCD camera or modified web-cam will give the best results, however it will work with most web-cams.
+
+AstroCTC is free software licenced under the terms of the GNU General Public License. It is intended for use with Linux only, but could be used in other environments with modifications.
+
+There are numerous video and image formats to choose from, however FITS support is fairly basic at present and should only be used by those familiar with it.
+
+While AstroCTC is primarily designed for astronomical use, it can also serve as a general web-cam program.
+
+## **Status**
+
+AstroCTC is beta software and as such will probably have some bugs. The README file has instructions on how to get started, but a proper build script and binaries will hopefully be forthcoming before too long.
