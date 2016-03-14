@@ -23,6 +23,7 @@ AstroCTC has a number features for easy capture. You can save and maintain prese
 The following were taken on separate occasions using a Meade LX90 8" Telescope fitted with Celestron NexImage CCD Camera and a Baader UV/IR cut filter.
 
 ![Jupiter1.png](https://github.com/mr-headwind/AstroCTC/blob/master/IMAGES/Jupiter1.png)
+![Jupiter2.png](https://github.com/mr-headwind/AstroCTC/blob/master/IMAGES/Jupiter2.png)
 
 ### **Status**
 
