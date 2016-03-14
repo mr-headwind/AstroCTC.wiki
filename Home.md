@@ -10,6 +10,14 @@ There are numerous video and image formats to choose from, however FITS support 
 
 While AstroCTC is primarily designed for astronomical use, it can also serve as a general web-cam program.
 
+### **Some Things You Can Do...**
+
+AstroCTC has a number features for easy capture. You can save and maintain preset profiles for different cameras, objects and conditions. All controls and settings available for the camera are shown and night vision is also an option. Video capture can limited by time, number of frames or unlimited. Snapshots can be in multiples and there is also a block delay option for time-lapse.
+
+### **Samples**
+
+
+
 ### **Status**
 
 AstroCTC is beta software and as such will probably have some bugs. The README file has instructions on how to get started, but a proper build script and binaries will hopefully be forthcoming before too long.
