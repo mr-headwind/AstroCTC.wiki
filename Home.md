@@ -16,6 +16,8 @@ AstroCTC has a number features for easy capture. You can save and maintain prese
 
 ### **Screenshots**
 
+Main screen
+![Main screen](https://github.com/mr-headwind/AstroCTC/blob/master/IMAGES/Main.png)
 
 
 ### **Samples**
