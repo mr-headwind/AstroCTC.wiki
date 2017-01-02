@@ -27,7 +27,7 @@ The following were taken on separate occasions using a Meade LX90 8" Telescope f
 
 ### **Status**
 
-AstroCTC is beta software and as such will probably have some bugs. The README file has instructions on how to get started, but a proper build script and binaries will hopefully be forthcoming before too long.
+AstroCTC is beta software and as such will probably have some bugs. The README file has instructions on how to get started and general project notes.
 
 ### **Technical**
 
