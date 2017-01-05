@@ -8,7 +8,7 @@ AstroCTC is free software licenced under the terms of the GNU General Public Lic
 
 While AstroCTC is primarily designed for use in astronomy, it can also serve as a general web-cam program.
 
-See also:-  [AstroCTC at SourceForge](https://astroctc.sourceforge.net)
+See also:-  [AstroCTC at SourceForge](https://sourceforge.net/projects/astroctc/)
 
 ### **Some Things You Can Do...**
 
