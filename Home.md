@@ -8,6 +8,8 @@ AstroCTC is free software licenced under the terms of the GNU General Public Lic
 
 While AstroCTC is primarily designed for use in astronomy, it can also serve as a general web-cam program.
 
+See also:-  [AstroCTC at SourceForge](https://astroctc.sourceforge.net)
+
 ### **Some Things You Can Do...**
 
 AstroCTC has a number features for easy capture. You can save and maintain preset profiles for different cameras, objects and conditions. All controls and settings available for the camera are shown and night vision is an option. Video capture can limited by time, number of frames or unlimited. Snapshots can be in multiples and there is also a block delay option for time-lapse imaging.
